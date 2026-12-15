@@ -1,0 +1,59 @@
+{
+    "brim_type": "outer_only",
+    "default_acceleration": [
+        "500"
+    ],
+    "from": "User",
+    "inherits": "process template @Creality CR-10S 0.4 nozzle",
+    "initial_layer_acceleration": [
+        "300"
+    ],
+    "initial_layer_infill_speed": [
+        "30"
+    ],
+    "initial_layer_line_width": "0.5",
+    "initial_layer_travel_acceleration": [
+        "60"
+    ],
+    "inner_wall_acceleration": [
+        "500"
+    ],
+    "name": "CR-10S 0.20 mm Standard",
+    "outer_wall_acceleration": [
+        "500"
+    ],
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "CR-10S 0.20 mm Standard",
+    "slow_down_layers": "3",
+    "travel_acceleration": [
+        "1000"
+    ],
+    "version": "1.7.0.2",
+    "bridge_speed": [
+        "25"
+    ],
+    "layer_height": "0.2",
+    "wall_generator": "arachne",
+    "min_feature_size": "20%",
+    "outer_wall_speed": [
+        "35"
+    ],
+    "inner_wall_speed": [
+        "55"
+    ],
+    "overhang_1_4_speed": [
+        "25"
+    ],
+    "overhang_2_4_speed": [
+        "22"
+    ],
+    "overhang_3_4_speed": [
+        "18"
+    ],
+    "enable_support": "0"
+}
